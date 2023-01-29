@@ -63,7 +63,7 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 8. Drag the `mods` folder and the `config` folder into the custom instance's .minecraft folder.
 
-9. You should now have these files in your instance's directory.
+9. You should now have these files in your instance's .minecraft folder.
 
 ![image](https://user-images.githubusercontent.com/102361830/215319452-f0af23ab-12af-41b9-a466-16ccdf6cfb52.png)
 
@@ -89,7 +89,7 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 5. Open the extracted zip file from earlier.
 
-6. Drag the `mods` folder and the `config` folder into the custom instance's .minecraft folder.
+6. Drag the `mods` folder and the `config` folder into the custom instance's directory.
 
 7. You should now have these files in your instance's directory.
 
