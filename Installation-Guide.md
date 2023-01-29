@@ -1,4 +1,4 @@
-# Downloading the Modpack
+### Downloading the Modpack
 Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) and click the green "Code" dropdown, and select "Download ZIP". Then, extract the zip file and delete the `LICENSE` and `README.md` files.
 
 *(OPTIONAL) - If you'd like/need to, you can install Optifine [here](http://optifine.net/adloadx?f=OptiFine_1.16.5_HD_U_G8.jar). Just drag the `OptiFine_1.16.5_HD_U_G8.jar` file into the mods folder of the extracted zip file before continuing.*
