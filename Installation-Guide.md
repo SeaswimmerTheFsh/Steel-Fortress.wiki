@@ -1,13 +1,11 @@
 ### Downloading the Modpack
 Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) and click the green "Code" dropdown, and select "Download ZIP". Then, extract the zip file and delete the `LICENSE` and `README.md` files.
 
-*(OPTIONAL) - If you'd like/need to, you can install Optifine [here](http://optifine.net/adloadx?f=OptiFine_1.16.5_HD_U_G8.jar). Just drag the `OptiFine_1.16.5_HD_U_G8.jar` file into the mods folder of the extracted zip file before continuing.*
-
 **There is no installation guide for the vanilla launcher. I will not provide support to those using the vanilla launcher. You can get any of the listed launchers from the links below:**
 
 [CurseForge](https://download.curseforge.com)
 
-[MultiMC](https://multimc.org)
+[Prism Launcher](https://prismlauncher.org)
 
 [ATLauncher](https://atlauncher.com)
 
@@ -32,14 +30,14 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 7. Launch the game.
 
-## MultiMC/PolyMC
-*Note: This guide was written with MultiMC in mind, but due to PolyMC's nature as a fork of MultiMC, the steps should be very similar.*
+## MultiMC/Prism Launcher
+*Note: This guide was written with MultiMC in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar.*
 
 1. Create a new instance.
 
 ![image](https://user-images.githubusercontent.com/102361830/215318996-12e286ab-8717-4a2d-8707-7aeb89d944d2.png)
 
-2. The name, group, and image doesn't matter, just make sure Vanilla version `1.16.5` is selected in the Version list.
+2. The name, group, and image doesn't matter, just make sure Vanilla version `1.19.2` is selected in the Version list.
 
 ![image](https://user-images.githubusercontent.com/102361830/215319036-a2c58b3b-fa5b-4823-bd85-958ecb70a0ad.png)
 
