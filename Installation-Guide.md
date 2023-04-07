@@ -9,53 +9,24 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 [ATLauncher](https://atlauncher.com)
 
-## CurseForge Launcher
-1. Create a new custom profile.
-
-![image](https://user-images.githubusercontent.com/102361830/215318602-d4ba8659-4743-4e38-9d9e-0763a727090f.png)
-
-2. The profile name and logo doesn't matter, just set the Minecraft Version to `1.16.5` and the modloader version to `forge-36.2.39`.
-
-3. Right click the new custom profile and press "Open Folder".
-
-![image](https://user-images.githubusercontent.com/102361830/215318666-e948583b-17bf-47da-b401-03b050c67df5.png)
-
-4. Open the extracted zip file from earlier.
-
-5. Drag the `mods` folder and the `config` folder into the custom profile's directory.
-
-6. You should now have these files in your custom profile's directory.
-
-![image](https://user-images.githubusercontent.com/102361830/215318873-012eb220-2c5f-4b5e-9b76-e2f419d2a5d3.png)
-
-7. Launch the game.
-
-## MultiMC/Prism Launcher
-*Note: This guide was written with MultiMC in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar.*
+## Prism Launcher (MultiMC)
+*Note: This guide was written with Prism Launcher in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar.*
 
 1. Create a new instance.
 
-![image](https://user-images.githubusercontent.com/102361830/215318996-12e286ab-8717-4a2d-8707-7aeb89d944d2.png)
+![image](https://user-images.githubusercontent.com/102361830/230660933-97182b79-c292-4701-91ec-eff841132619.png)
 
-2. The name, group, and image doesn't matter, just make sure Vanilla version `1.19.2` is selected in the Version list.
+2. The name, group, and icon don't matter, however make sure that your Version is set to "1.19.2" under "Vanilla" and that your mod loader is set to Forge version 43.2.8.
 
-![image](https://user-images.githubusercontent.com/102361830/215319036-a2c58b3b-fa5b-4823-bd85-958ecb70a0ad.png)
+![image](https://user-images.githubusercontent.com/102361830/230661205-abaa4d6d-e272-4f08-99df-0150f1ae9556.png)
 
 3. Right click the instance and press "Edit Instance".
 
-![image](https://user-images.githubusercontent.com/102361830/215319062-d9dcae4f-65e5-4043-843e-b14ea8baa222.png)
+![image](https://user-images.githubusercontent.com/102361830/230661332-2f5145a5-da3d-423c-b3fa-6be19b2c773d.png)
 
-4. Press "Install Forge" on the sidebar.
+4. Click "Open .minecraft".
 
-![image](https://user-images.githubusercontent.com/102361830/215319098-50d5f6cf-6d1e-4519-92b9-c54d27c8478a.png)
-
-5. Select version ``36.2.39`` and press "Ok".
-
-![image](https://user-images.githubusercontent.com/102361830/215319129-13e6aeca-75b7-4aca-837b-0ccce309cdb5.png)
-
-6. Click "Open .minecraft".
-
-![image](https://user-images.githubusercontent.com/102361830/215319384-0119e219-9ad4-4ed3-89e7-d634dcb0669f.png)
+![image](https://user-images.githubusercontent.com/102361830/230661412-5449673c-8db0-4581-b38f-1777f9147ba7.png)
 
 7. Open the extracted zip file from earlier.
 
@@ -63,11 +34,11 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 9. You should now have these files in your instance's .minecraft folder.
 
-![image](https://user-images.githubusercontent.com/102361830/215319452-f0af23ab-12af-41b9-a466-16ccdf6cfb52.png)
+![image](https://user-images.githubusercontent.com/102361830/230661499-20afe637-5989-4aab-b95e-d5d8131dcbd7.png)
 
 10. Launch the game.
 
-## ATLauncher
+## ATLauncher - **OUTDATED**
 
 1. Click "Vanilla Packs".
 
@@ -94,3 +65,24 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 ![image](https://user-images.githubusercontent.com/102361830/215319859-c32c5108-e2ae-489c-bcc8-3f2c24e4777c.png)
 
 8. Launch the game.
+
+## CurseForge Launcher - **OUTDATED**
+1. Create a new custom profile.
+
+![image](https://user-images.githubusercontent.com/102361830/215318602-d4ba8659-4743-4e38-9d9e-0763a727090f.png)
+
+2. The profile name and logo doesn't matter, just set the Minecraft Version to `1.16.5` and the modloader version to `forge-36.2.39`.
+
+3. Right click the new custom profile and press "Open Folder".
+
+![image](https://user-images.githubusercontent.com/102361830/215318666-e948583b-17bf-47da-b401-03b050c67df5.png)
+
+4. Open the extracted zip file from earlier.
+
+5. Drag the `mods` folder and the `config` folder into the custom profile's directory.
+
+6. You should now have these files in your custom profile's directory.
+
+![image](https://user-images.githubusercontent.com/102361830/215318873-012eb220-2c5f-4b5e-9b76-e2f419d2a5d3.png)
+
+7. Launch the game.
