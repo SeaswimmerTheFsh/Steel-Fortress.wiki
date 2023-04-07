@@ -9,6 +9,9 @@ Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) a
 
 [ATLauncher](https://atlauncher.com)
 
+### Installing Java
+Please click on [this link](https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.6%2B10/OpenJDK17U-jdk_x64_windows_hotspot_17.0.6_10.msi) and run the installer it downloads. If you are not on Windows you can find a compatible version [here](https://adoptium.net/temurin/releases/), just make sure you're using JDK 17.
+
 ## Prism Launcher (MultiMC)
 *Note: This guide was written with Prism Launcher in mind, but due to Prism Launcher's nature as a fork of MultiMC, the steps should be very similar.*
 
