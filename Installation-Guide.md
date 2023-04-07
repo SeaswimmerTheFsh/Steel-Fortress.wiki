@@ -19,7 +19,7 @@ Please click on [this link](https://github.com/adoptium/temurin17-binaries/relea
 
 ![image](https://user-images.githubusercontent.com/102361830/230660933-97182b79-c292-4701-91ec-eff841132619.png)
 
-2. The name, group, and icon don't matter, however make sure that your Version is set to "1.19.2" under "Vanilla" and that your mod loader is set to Forge version 43.2.8.
+2. The name, group, and icon don't matter, however make sure that your Version is set to `1.19.2` under "Vanilla" and that your mod loader is set to Forge version `43.2.8`.
 
 ![image](https://user-images.githubusercontent.com/102361830/230661205-abaa4d6d-e272-4f08-99df-0150f1ae9556.png)
 
