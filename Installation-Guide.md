@@ -1,3 +1,4 @@
+# THIS WIKI IS OUTDATED - Please see the [GalacticFactory Wiki](https://github.com/SeaswimmerTheFsh/GalacticFactory/wiki) if you are looking for an installation guide.
 ### Downloading the Modpack
 Firstly, go to [this link](https://github.com/SeaswimmerTheFsh/Steel-Fortress) and click the green "Code" dropdown, and select "Download ZIP". Then, extract the zip file and delete the `LICENSE` and `README.md` files.
 
